@@ -1,0 +1,10 @@
+{
+  "/admin/page": "app/admin/page.js",
+  "/admin/productos/page": "app/admin/productos/page.js",
+  "/admin/tipos/page": "app/admin/tipos/page.js",
+  "/api/auth/login/route": "app/api/auth/login/route.js",
+  "/api/productos/route": "app/api/productos/route.js",
+  "/api/tipos-producto/route": "app/api/tipos-producto/route.js",
+  "/login/page": "app/login/page.js",
+  "/tienda/page": "app/tienda/page.js"
+}
